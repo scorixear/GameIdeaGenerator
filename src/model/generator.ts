@@ -38,7 +38,7 @@ function pickRandom(categoryName: keyof typeof data): string {
         {
             randomIndex = (randomIndex + 1) % category.length;
         }
-        else{
+        else {
             recentlyUsed.push(result);
             break;
         }
@@ -158,7 +158,7 @@ function generateGenre(parameters: string[]) {
     if(useModifiers) {
         const perspective = pickRandomOrNone('perspective', 0.2);
         const genreDetail = pickRandomOrNone('genre_modifier', 0.25);
-        const genre = pickRandomOrNone('genre', (perspective)?0.25:0.85);
+        const genre = pickRandomOrNone('genre', (perspective) ? 0.25 : 0.85);
         return perspective + ' ' + genreDetail + ' ' + genre;
     }
 
@@ -187,22 +187,18 @@ function generateMood() {
     return pickRandomOrNone('mood', 0.3);
 }
 
-
-
 function formatOutput(result: string) {
     result = result.trim();
     result = result.replace(/ +(?= )/g, '');
     result = result.replace(' -', '-');
     result = result.replace('- ', '-');
-    result = result[0].toUpperCase() + result .substring(1, result.length);
-    if(result.substring(-1) == ',')
-    {
+    result = result[0].toUpperCase() + result.substring(1, result.length);
+    if (result.substring(-1) == ',') {
         result = result.substring(0, result.length - 1).trim();
     }
     result = result + '.';
     result = result.replace(' ,', ',');
-    if(result.endsWith(',.'))
-    {
+    if (result.endsWith(',.')) {
         result = result.substring(0, result.length - 2).trim() + '.';
     }
     return result;

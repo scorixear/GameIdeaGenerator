@@ -57,19 +57,19 @@ function pluralize(word: string)
         case 'fish':
             return 'fish';
         default:
-            if(word.substring(-2) == 'ey') {
+            if(word.endsWith('ey')) {
                 return word + 's';
             }
-            if(word.substring(-1) == 'y') {
+            if(word.endsWith('y')) {
                 return word.substring(0, word.length - 1) + 'ies';
             }
-            if(word.substring(-1) == 'h') {
+            if(word.endsWith('h')) {
                 return word + 'es';
             }
-            if(word.substring(-3) == 'man') {
+            if(word.endsWith('man')) {
                 return word.substring(0, word.length - 3) + 'men';
             }
-            if(word.substring(-5) == 'child') {
+            if(word.endsWith('child')) {
                 return word + 'ren';
             }
 

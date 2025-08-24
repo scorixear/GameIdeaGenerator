@@ -18,7 +18,6 @@
                     <br></br>
                     <a href="https://seblague.github.io/ideagenerator/" target="_blank">GitHub Page</a>
                 </p>
-
             </slot>
         </div>
     </div>

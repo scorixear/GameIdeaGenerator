@@ -1,5 +1,3 @@
-// src/api/imageGenerator.ts
-
 export async function generateImage(prompt: string, apiKey: string, model: string, size: string): Promise<string> {
     const prePrompt = "An in-game scene of the following game: ";
     prompt = prePrompt + prompt;
@@ -32,6 +30,5 @@ export async function generateImage(prompt: string, apiKey: string, model: strin
     }
 
     const data = await response.json();
-    // DALL-E returns an array of images
     return data.data[0].url;
 }
