@@ -75,8 +75,8 @@ h1 {
   font-size: 2.5rem;
   font-weight: 700;
   letter-spacing: 2px;
-  margin-top: 1rem;
-  margin-bottom: 1rem;
+  margin-top: 0.2rem;
+  margin-bottom: 0.2rem;
 }
 
 .idea-box {
@@ -102,16 +102,16 @@ h1 {
 }
 
 .generate-btn {
-  background: linear-gradient(90deg, #6366f1 0%, #3b82f6 100%);
-  color: #fff;
+  padding: 1rem 2.5rem;
   border: none;
   border-radius: 12px;
-  padding: 1rem 2.5rem;
   font-size: 1.25rem;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.2s, transform 0.2s;
+  color: #fff;
+  background: linear-gradient(90deg, #6366f1 0%, #3b82f6 100%);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: background 0.2s, transform 0.2s;
 }
 
 .generate-btn:hover {

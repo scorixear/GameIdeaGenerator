@@ -1,5 +1,7 @@
-# Vue 3 + TypeScript + Vite
+# The Game Idea Generator
+A website, that generates game ideas and uses OpenAI's Image Generation Models to create concept art for the generated ideas.
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Highly inspired by Sebastian Lague's [Game Idea Generator](https://seblague.github.io/ideagenerator/).
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+His Github [Profile](https://github.com/SebLague).
+His [Youtube-Video](https://www.youtube.com/watch?v=--GB9qyZJqg).
